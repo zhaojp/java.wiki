@@ -10,5 +10,5 @@ src
 --------jsp  
 ----------index.jsp  
 --------web.xml  
---------dispatcher-servlet.xml
+--------dispatcher-servlet.xml  
 build.gradle
