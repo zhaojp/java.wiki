@@ -5,10 +5,10 @@ src
 ----java  
 ------com.test.example  
 --------HelloController.java
-    webapp
-      WEB-INF
-        jsp
-          index.jsp
-        web.xml
-        dispatcher-servlet.xml
+----webapp  
+------WEB-INF  
+--------jsp  
+----------index.jsp  
+--------web.xml  
+--------dispatcher-servlet.xml
 build.gradle
