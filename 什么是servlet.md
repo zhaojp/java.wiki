@@ -1,4 +1,4 @@
-什么是servlet
+
 
 1. servlet是运行于服务器的java程序。
 2.server 接收请求后创建一个servlet实例
@@ -10,10 +10,4 @@
 8.servlet能够和web服务器交互，servlet线程之间可以共享数据，这样可以有数据库连接池之类的很容易实现
 
 
-spring MVC 介绍  这篇文章非常好
-http://www.admin10000.com/document/6436.html
 
-sprint IOC 理解
-http://www.cnblogs.com/xdp-gacl/p/4249939.html
-
-mvc:interceptors   mvc拦截器
