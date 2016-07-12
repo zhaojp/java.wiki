@@ -1,0 +1,1 @@
+http://www.infoq.com/cn/articles/Gradle-application-in-large-Java-projects/
