@@ -1,10 +1,10 @@
 1.目录结构
 
-src
-  main
-    java
-       com.test.example
-         HelloController.java
+src  
+**main  
+****java
+******com.test.example  
+********HelloController.java
     webapp
       WEB-INF
         jsp
