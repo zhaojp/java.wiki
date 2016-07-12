@@ -2,7 +2,7 @@
 
 src  
 **main  
-****java
+****java  
 ******com.test.example  
 ********HelloController.java
     webapp
