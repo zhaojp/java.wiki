@@ -4,7 +4,7 @@ src
 --main  
 ----java  
 ------com.test.example  
---------HelloController.java
+--------HelloController.java  
 ----webapp  
 ------WEB-INF  
 --------jsp  
