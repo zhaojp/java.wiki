@@ -1,10 +1,10 @@
 http://haohaoxuexi.iteye.com/blog/1843309  
 
 主要是 sqlSessionFactory 这个重要的bean的配置  还有dataSource这个bean的配置
-   <bean id="sqlSessionFactory" class="org.mybatis.spring.SqlSessionFactoryBean">  
-              <property name="dataSource" ref="dataSource" />
-              <property name="typeAliasesPackage" value="com.yeahmobi.ymboost.dal" />
-       </bean>
+   <bean id="sqlSessionFactory" class="org.mybatis.spring.SqlSessionFactoryBean">    
+              <property name="dataSource" ref="dataSource" />  
+              <property name="typeAliasesPackage" value="com.yeahmobi.ymboost.dal" />  
+   </bean>  
 
      <bean id="dataSource" class="org.apache.commons.dbcp.BasicDataSource" destroy-method="close">
               <property name="driverClassName" value="@jdbc.driverClassName@" />
