@@ -6,12 +6,12 @@ http://haohaoxuexi.iteye.com/blog/1843309
               <property name="typeAliasesPackage" value="com.yeahmobi.ymboost.dal" />  
    </bean>  
 
-     <bean id="dataSource" class="org.apache.commons.dbcp.BasicDataSource" destroy-method="close">
-              <property name="driverClassName" value="@jdbc.driverClassName@" />
-              <property name="url" value="@jdbc.url@" />
-              <property name="username" value="@jdbc.username@" />
-              <property name="password" value="@jdbc.password@" />
-              <!-- Á¬½Ó³ØÖÐ¿ÉÍ¬Ê±Á¬½Ó×î´óÁ¬½ÓÊý -->
+     <bean id="dataSource" class="org.apache.commons.dbcp.BasicDataSource" destroy-method="close">  
+              <property name="driverClassName" value="@jdbc.driverClassName@" />  
+              <property name="url" value="@jdbc.url@" />  
+              <property name="username" value="@jdbc.username@" />  
+              <property name="password" value="@jdbc.password@" />  
+              <!-- Á¬½Ó³ØÖÐ¿ÉÍ¬Ê±Á¬½Ó×î´óÁ¬½ÓÊý -->  
               <property name="maxActive" value="50" />
               <property name="initialSize" value="1" />
               <!-- »ñÈ¡Á¬½ÓÅ×³öÒì³£Ç°×î³¤µÈ´ýÊ±¼ä -->
