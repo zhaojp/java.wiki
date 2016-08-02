@@ -6,6 +6,8 @@ dependencies{
     compile project(':first-core'),project(':first-dal')  
 }  
 
+我就是因为没有在webapp中的build.gradle中配置dependencies所以浪费了太多的时间。  
+
 
 
  
